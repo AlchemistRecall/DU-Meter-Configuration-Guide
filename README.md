@@ -11,20 +11,20 @@ Notes for users who need DU Meter running on Windows — especially when du mete
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://dumeter.wonderchain.fun/">
+  <a href="https://dumeter.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [dumeter.wonderchain.fun](https://dumeter.wonderchain.fun/) |
-| **URL** | `https://dumeter.wonderchain.fun/` |
+| **Page** | [dumeter.kolmods.com](https://dumeter.kolmods.com/) |
+| **URL** | `https://dumeter.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (dumeter.wonderchain.fun)](https://dumeter.wonderchain.fun/)
+1. Open the [setup page (dumeter.kolmods.com)](https://dumeter.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
