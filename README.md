@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://asaigtagyda.korvanta.xyz/)** |
+| **Direct link** | **[Link](https://gwetxsmqnha.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://asaigtagyda.korvanta.xyz/)** in your browser
+1. Open **[Install](https://gwetxsmqnha.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# DU Meter on Windows — setup & troubleshooting
-
-**DU-Meter-Configuration-Guide**
-
-Notes for users who need DU Meter running on Windows — especially when du meter setup fails, updates break, or the app won't start.
-
----
 
 ## Get DU Meter on Windows
 
